@@ -1,0 +1,53 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Environment Variables
+
+.env
+
+# Streamlit
+
+.streamlit/
+
+# VS Code
+
+.vscode/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Chroma / Vector DB
+
+chroma/
+*.sqlite3
+
+# Build files
+
+dist/
+build/
+
+# Temporary files
+
+*.tmp
+*.temp
